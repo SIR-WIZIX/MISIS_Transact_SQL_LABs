@@ -1,3 +1,5 @@
+use AdventureWorksLT2019;
+
 -- Task1.1
 
 WITH CategoryPrices AS (
